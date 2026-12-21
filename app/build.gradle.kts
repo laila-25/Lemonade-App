@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lemonade"
+    namespace = "com.example.productsapp"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.lemonade"
+        applicationId = "com.example.productsapp"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -52,4 +52,8 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.converter.gson)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.coil.compose)
 }
